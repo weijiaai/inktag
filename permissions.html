@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<title>权限用途与第三方清单 · 印刻 InkTag</title>
+<style>
+:root { --primary: #FF5A3C; --ink: #1c1b1f; --muted: #5f5e66; --bg: #faf9f7; --card: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.75; }
+header { background: var(--card); border-bottom: 3px solid var(--primary); padding: 20px 16px; }
+header .wrap, main, footer .wrap { max-width: 860px; margin: 0 auto; }
+h1 { font-size: 24px; margin: 0 0 4px; }
+.sub { color: var(--muted); font-size: 14px; margin: 0; }
+nav { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+nav a { font-size: 14px; text-decoration: none; color: var(--primary);
+  border: 1px solid var(--primary); border-radius: 999px; padding: 4px 14px; }
+nav a.active { background: var(--primary); color: #fff; }
+main { background: var(--card); margin-top: 20px; margin-bottom: 32px;
+  padding: 28px 24px; border-radius: 12px; border: 1px solid #eceae6; }
+h2 { font-size: 19px; margin: 28px 0 8px; border-left: 4px solid var(--primary); padding-left: 10px; }
+h2:first-of-type { margin-top: 0; }
+p { margin: 8px 0; white-space: pre-line; }
+a { color: var(--primary); }
+footer { color: var(--muted); font-size: 13px; padding: 0 16px 32px; }
+footer .wrap { border-top: 1px solid #e4e2de; padding-top: 14px; }
+.updated { color: var(--muted); font-size: 13px; }
+ul.toc { padding-left: 20px; }
+ul.toc li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>印刻 InkTag</h1>
+  <p class="sub">一台手机，打印所有热敏标签与小票</p>
+  <nav>
+<a href="index.html" class="">首页</a>
+<a href="privacy.html" class="">隐私政策</a>
+<a href="terms.html" class="">用户协议</a>
+<a href="permissions.html" class="active">权限与第三方</a>
+<a href="datasafety.html" class="">数据安全</a>
+  </nav>
+</div></header>
+<main>
+<h2>权限用途与第三方清单</h2>
+<p>我们遵循&quot;最小必要&quot;原则申请权限。下表说明每项权限的用途、申请时机与拒绝后果；与打印无关的权限（存储、相机、麦克风、位置[Android 12+]等）一律不申请。</p>
+<h2>附近设备权限（BLUETOOTH_SCAN）· Android 12 及以上</h2>
+<p>用途：搜索附近处于可发现状态的打印机。
+申请时机：您在「连接打印机」页首次点击&quot;搜索&quot;时。
+拒绝后果：无法搜索新打印机，但已配对设备连接与全部编辑功能不受影响，可随时在系统设置中重新授权。</p>
+<h2>蓝牙连接权限（BLUETOOTH_CONNECT）· Android 12 及以上</h2>
+<p>用途：与已搜索到的打印机建立连接并传输打印数据。
+申请时机：首次连接打印机时。
+拒绝后果：无法连接打印机，其他功能可正常使用。</p>
+<h2>位置权限（ACCESS_FINE_LOCATION）· Android 11 及以下</h2>
+<p>用途：旧版 Android 系统的蓝牙扫描依赖定位服务，此为系统强制要求，本应用不读取、不存储、不上传您的位置信息。
+申请时机：Android 11 及以下设备首次搜索打印机时。
+拒绝后果：无法搜索附近打印机（已保存设备仍可尝试连接）。</p>
+<h2>传统蓝牙权限（BLUETOOTH / BLUETOOTH_ADMIN）· Android 11 及以下</h2>
+<p>用途：蓝牙扫描、配对与连接（系统在安装时授予，无需运行时弹窗）。</p>
+<h2>网络权限（INTERNET）· 所有版本</h2>
+<p>用途：仅用于与您手动添加的网络打印机建立局域网直连（TCP，常见端口 9100）并传输打印数据；不访问互联网，无任何服务器通信。
+申请时机：安装时授予（普通权限，无运行时弹窗）；仅在您主动点击&quot;连接网络打印机&quot;时才会发起局域网连接。
+拒绝后果：无法使用网络打印机；蓝牙连接与全部编辑功能不受影响。</p>
+<h2>我们不申请的权限</h2>
+<p>· 相册/存储读写：通过系统文件选择器按需选取 CSV 与图片，不申请 READ/WRITE_EXTERNAL_STORAGE
+· 相机、麦克风、通讯录、通话记录：均不申请</p>
+<h2>第三方清单</h2>
+<p>· ZXing core 3.5.4（Apache-2.0）— 本机条码/二维码生成，离线运行，不收集任何信息
+· AboutLibraries 15.3.0（Apache-2.0）— 开源许可清单展示，纯界面组件，无网络请求、不收集任何信息
+· 除此之外，本应用不接入任何第三方 SDK，无数据收集、无统计、无广告。</p>
+<p class="updated">更新日期：2026-12-03</p>
+</main>
+<footer><div class="wrap">
+  印刻 InkTag · 联系邮箱 <a href="mailto:support@vegar.cn">support@vegar.cn</a> ·
+  本页与应用内《隐私政策》《用户协议》同源（zh-CN 基准）
+</div></footer>
+</body>
+</html>
